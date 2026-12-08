@@ -1,0 +1,73 @@
+body {
+    font-family: "Old Standard TT", serif;
+    background-color: #350435
+}
+
+header {
+    min-height: 80vh;
+    background-image: url("../images/artem-maltsev-3n7DdlkMfEg-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+section h2 {
+    font-size: 2.5rem;
+}
+.form-label {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.form-control {
+    background-color: #d7c4e9;
+    color: #ffffff;
+    border-color: #000000;
+}
+
+.form-control::placeholder {
+    color: #636363;
+}
+
+footer {
+    background-color: #553855;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.25rem;
+}
+
+.form-section {
+    padding: 3rem 0;
+}
+
+.form-panel {
+    background-color: #553855;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.output-section {
+    padding: 3rem 0;
+}
+
+.output-panel {
+    min-height: 500px;
+    background-color: #553855;
+    border-radius: 12px;
+    padding: 2.5rem;
+}
